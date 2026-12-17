@@ -6,18 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇴 CO 01 - xiaohe",
-        "🇨🇴 CO 02 - xiaohe",
-        "🇨🇴 CO 03 - xiaohe"
+        "🇹🇲 TM 01 - xiaohe",
+        "🇹🇲 TM 02 - xiaohe",
+        "🇹🇲 TM 03 - xiaohe",
+        "🇹🇲 TM 04 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇴 CO 01 - xiaohe",
-        "🇨🇴 CO 02 - xiaohe",
-        "🇨🇴 CO 03 - xiaohe"
+        "🇹🇲 TM 01 - xiaohe",
+        "🇹🇲 TM 02 - xiaohe",
+        "🇹🇲 TM 03 - xiaohe",
+        "🇹🇲 TM 04 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
