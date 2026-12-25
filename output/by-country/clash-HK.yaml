@@ -50,6 +50,17 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇭🇰 中国香港 (Hong Kong) 05 - xiaohe
   type: vmess
+  server: 151.247.44.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇭🇰 中国香港 (Hong Kong) 06 - xiaohe
+  type: vmess
   server: 151.247.44.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -59,7 +70,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 06 - xiaohe
+- name: 🇭🇰 中国香港 (Hong Kong) 07 - xiaohe
+  type: vmess
+  server: 87.83.171.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇭🇰 中国香港 (Hong Kong) 08 - xiaohe
   type: vmess
   server: 87.83.171.8
   port: 1270
@@ -70,34 +92,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 07 - xiaohe
-  type: ss
-  server: 151.247.44.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇭🇰 中国香港 (Hong Kong) 08 - xiaohe
+- name: 🇭🇰 中国香港 (Hong Kong) 09 - xiaohe
   type: vmess
-  server: 151.247.44.17
-  port: 1270
+  server: 151.247.44.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇭🇰 中国香港 (Hong Kong) 09 - xiaohe
-  type: ss
-  server: 151.247.44.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 10 - xiaohe
   type: vmess
-  server: 87.83.171.8
+  server: 151.247.44.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -108,15 +116,15 @@ proxies:
   servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 11 - xiaohe
   type: vmess
-  server: 87.83.171.8
-  port: 1270
+  server: 151.247.44.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇭🇰 中国香港 (Hong Kong) 12 - xiaohe
   type: vmess
   server: 151.247.44.6
@@ -130,6 +138,24 @@ proxies:
   servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 13 - xiaohe
   type: vmess
+  server: 151.247.44.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 14 - xiaohe
+  type: ss
+  server: 151.247.44.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇭🇰 中国香港 (Hong Kong) 15 - xiaohe
+  type: vmess
   server: 87.83.171.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -139,39 +165,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 14 - xiaohe
-  type: vmess
-  server: 151.247.44.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇭🇰 中国香港 (Hong Kong) 15 - xiaohe
-  type: vmess
-  server: 151.247.44.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 16 - xiaohe
   type: vmess
-  server: 151.247.44.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 156.245.232.239
+  port: 35043
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 17 - xiaohe
   type: vmess
   server: 151.247.44.17
@@ -185,7 +193,7 @@ proxies:
   servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 18 - xiaohe
   type: vmess
-  server: 87.83.171.8
+  server: 151.247.44.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -196,15 +204,15 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇭🇰 中国香港 (Hong Kong) 19 - xiaohe
   type: vmess
-  server: 151.247.44.15
-  port: 11371
+  server: 151.247.44.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇭🇰 中国香港 (Hong Kong) 20 - xiaohe
   type: vmess
   server: 151.247.44.8
@@ -217,13 +225,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 21 - xiaohe
-  type: ss
-  server: 151.247.44.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇭🇰 中国香港 (Hong Kong) 22 - xiaohe
   type: vmess
   server: 151.247.44.17
   port: 1270
@@ -234,6 +235,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇭🇰 中国香港 (Hong Kong) 22 - xiaohe
+  type: vmess
+  server: 151.247.44.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 23 - xiaohe
   type: vmess
   server: 151.247.44.8
@@ -244,15 +256,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 24 - xiaohe
-  type: ss
-  server: 87.83.171.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇭🇰 中国香港 (Hong Kong) 25 - xiaohe
   type: vmess
   server: 151.247.44.8
   port: 1270
@@ -262,7 +267,34 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
+- name: 🇭🇰 中国香港 (Hong Kong) 25 - xiaohe
+  type: vless
+  server: 91.199.84.134
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ekb.eg
+- name: 🇭🇰 中国香港 (Hong Kong) 26 - xiaohe
+  type: ss
+  server: 151.247.44.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇭🇰 中国香港 (Hong Kong) 27 - xiaohe
+  type: vmess
+  server: 151.247.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -293,6 +325,8 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 23 - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 24 - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 25 - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 26 - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 27 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -323,5 +357,7 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 23 - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 24 - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 25 - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 26 - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 27 - xiaohe
 rules:
 - MATCH,PROXIES
