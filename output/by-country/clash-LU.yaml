@@ -16,6 +16,27 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇱🇺 LU 02 - xiaohe
+  type: vless
+  server: 104.18.2.92
+  port: 443
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: abibas.nl.eu.org
+  network: ws
+  ws-opts:
+    path: /l33tLhx0SFASG4l9FERJ1g
+    headers:
+      Host: abibas.nl.eu.org
+- name: 🇱🇺 LU 03 - xiaohe
+  type: ss
+  server: 158.173.198.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇱🇺 LU 04 - xiaohe
   type: vmess
   server: 158.173.198.8
   port: 1270
@@ -26,13 +47,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇱🇺 LU 03 - xiaohe
-  type: ss
-  server: 158.173.198.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -41,6 +55,7 @@ proxy-groups:
   - 🇱🇺 LU 01 - xiaohe
   - 🇱🇺 LU 02 - xiaohe
   - 🇱🇺 LU 03 - xiaohe
+  - 🇱🇺 LU 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -49,5 +64,6 @@ proxy-groups:
   - 🇱🇺 LU 01 - xiaohe
   - 🇱🇺 LU 02 - xiaohe
   - 🇱🇺 LU 03 - xiaohe
+  - 🇱🇺 LU 04 - xiaohe
 rules:
 - MATCH,PROXIES
